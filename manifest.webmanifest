@@ -1,0 +1,19 @@
+{
+  "name": "Licenciatura 8° Básico · Escuela Roberto Ojeda Torres",
+  "short_name": "Licenciatura 8°",
+  "description": "Cápsula del tiempo audiovisual de la generación de 8° Básico de la Escuela Roberto Ojeda Torres.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#140b06",
+  "theme_color": "#140b06",
+  "lang": "es-CL",
+  "icons": [
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

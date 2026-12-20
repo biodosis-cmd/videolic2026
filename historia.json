@@ -1,0 +1,1215 @@
+{
+  "escuela": "Escuela Roberto Ojeda Torres",
+  "titulo": "Nuestra Historia",
+  "subtitulo": "Licenciatura 8° Básico · Una infancia compartida",
+  "escudo": "",
+  "tiemposPorDefecto": {
+    "portadaCapitulo": 7,
+    "fotoGuaguita": 3.6,
+    "fotoEtapa": 4.4,
+    "diptico": 3.6,
+    "frase": 5.6,
+    "portadaAno": 7,
+    "fotoAnual": 2.5,
+    "triptico": 4.4
+  },
+  "intro": {
+    "activo": true,
+    "titulo": "Video de Introducción",
+    "carpeta": "contenido/00-intro",
+    "archivo": "./contenido/00-intro/intro.mp4",
+    "ajuste": "contain",
+    "duracionEstimada": 10
+  },
+  "capitulos": [
+    {
+      "id": "guaguitas",
+      "tipo": "guaguitas",
+      "tema": "babies",
+      "etiqueta": "PRÓLOGO · PRIMEROS LATIDOS",
+      "titulo": "Antes de la campana",
+      "subtitulo": "Cuando todo era ternura, primeros pasos y sueños por comenzar...",
+      "carpeta": "contenido/01-guaguitas",
+      "musica": "./contenido/musica/Conchita - El Viaje.mp3",
+      "duracionPortada": 7,
+      "elementos": [
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/01-José_Andrade.jpg",
+          "nombre": "José Andrade",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/02-Agustin_Bustos.jpg",
+          "nombre": "Agustín Bustos",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/03-Simón_Delgadillo.jpeg",
+          "nombre": "Simón Delgadillo",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/04-Alberto_Estrada.jpg",
+          "nombre": "Alberto Estrada",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/05-Emilia_Fica.jpg",
+          "nombre": "Emilia Fica",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/06-Aral_Henriquez.jpg",
+          "nombre": "Aral Henríquez",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/07-Mariannell_Martinez.jpg",
+          "nombre": "Mariannell Martínez",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/08-Trinidad_Obando.jpg",
+          "nombre": "Trinidad Obando",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/09-Genesis_Peralta.jpg",
+          "nombre": "Génesis Peralta",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/10-Emilia_Raillanca.jpg",
+          "nombre": "Emilia Raillanca",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/11-Agustin_Reyes.jpg",
+          "nombre": "Agustín Reyes",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/12-Trinidad_Rubilar.jpg",
+          "nombre": "Trinidad Rubilar",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/13-Emilia_Ruiz.jpg",
+          "nombre": "Emilia Ruiz",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/14-Lucas_Silva.jpeg",
+          "nombre": "Lucas Silva",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/15-Belen_Silva.jpg",
+          "nombre": "Belén Silva",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/16-Johann_Belmar.jpg",
+          "nombre": "Johann Belmar",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/17-Josefina_Villa.jpg",
+          "nombre": "Josefina Villa",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/18-Martina_Gatica.jpg",
+          "nombre": "Martina Gatica",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/19-Eduardo_Pino.jpg",
+          "nombre": "Eduardo Pino",
+          "nota": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/01-guaguitas/20-Joaquin_Diaz.jpeg",
+          "nombre": "Joaquín Díaz",
+          "nota": ""
+        }
+      ],
+      "puenteFinal": {
+        "texto": "Y un día, esas pequeñas manos cruzaron la puerta de nuestra escuela para comenzar un viaje inolvidable...",
+        "autor": "Escuela Roberto Ojeda Torres",
+        "duracion": 7.8
+      }
+    },
+    {
+      "id": "ano-2017-2018",
+      "ano": "2017 – 2018",
+      "tipo": "anual",
+      "tema": "prebasica",
+      "etiqueta": "EDUCACIÓN PARVULARIA · TÍA PRISCILA",
+      "titulo": "Pre-Kínder y Kínder",
+      "subtitulo": "Primeros pasos, juegos y las primeras amistades junto a la guía y cariño de la Tía Priscila",
+      "carpeta": "contenido/2017-2018-prekinder-y-kinder",
+      "tramoMusica": "infancia",
+      "musica": "./contenido/musica/Ed Sheeran - Photograph (Lyrics).mp3",
+      "agruparVerticales": true,
+      "elementos": [
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2017-2018-prekinder-y-kinder/1.jpeg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2017-2018-prekinder-y-kinder/2.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2017-2018-prekinder-y-kinder/3.jpeg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2017-2018-prekinder-y-kinder/4.jpeg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2017-2018-prekinder-y-kinder/5.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2017-2018-prekinder-y-kinder/6.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2017-2018-prekinder-y-kinder/7.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "id": "ano-2019-2020",
+      "ano": "2019 – 2020",
+      "tipo": "anual",
+      "tema": "primer-ciclo",
+      "etiqueta": "PRIMEROS AÑOS DE BÁSICA · TÍA ENCARNACIÓN",
+      "titulo": "1° y 2° Básico",
+      "subtitulo": "Las primeras letras, el cariño y la guía inolvidable de la Tía Encarnación",
+      "carpeta": "contenido/2019-2020-1-y-2-basico",
+      "tramoMusica": "infancia",
+      "musica": "./contenido/musica/Ed Sheeran - Photograph (Lyrics).mp3",
+      "agruparVerticales": true,
+      "elementos": [
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2019-2020-1-y-2-basico/1WhatsApp Image 2026-12-15 at 00.17.09.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2019-2020-1-y-2-basico/2WhatsApp Image 2026-12-15 at 00.17.10.jpeg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2019-2020-1-y-2-basico/3WhatsApp Image 2026-12-15 at 00.17.10.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2019-2020-1-y-2-basico/4WhatsApp Image 2026-12-15 at 00.17.10.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2019-2020-1-y-2-basico/5WhatsApp Image 2026-12-15 at 00.17.10.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2019-2020-1-y-2-basico/2019-03-05_20190305_122121.jpg.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2019-2020-1-y-2-basico/WhatsApp Image 2026-12-15 at 00.17.10.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2019-2020-1-y-2-basico/WhatsApp Video 2026-12-15 at 00.17.11.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 29
+        }
+      ]
+    },
+    {
+      "id": "ano-2021-2022",
+      "ano": "2021 – 2022",
+      "tipo": "anual",
+      "tema": "primer-ciclo",
+      "etiqueta": "VALENTÍA Y REENCUENTRO · TÍA YESENIA",
+      "titulo": "3° y 4° Básico",
+      "subtitulo": "Entre pantallas, mascarillas y distancia, vencimos juntos la pandemia sin dejar de sonreír, sostenidos siempre por el cariño de la Tía Yesenia",
+      "duracionPortada": 7.2,
+      "carpeta": "contenido/2021-2022-3-y-4-basico",
+      "tramoMusica": "infancia",
+      "musica": "./contenido/musica/Ed Sheeran - Photograph (Lyrics).mp3",
+      "agruparVerticales": true,
+      "elementos": [
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0006.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0007.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0010.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0011.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0012.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0013.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0014.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0015.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0016.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0017.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0018.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0019.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0020.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0022.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2021-2022-3-y-4-basico/IMG-20261216-WA0023.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "id": "profesor-guia-segundo-ciclo",
+      "ano": "2023 – 2026",
+      "tipo": "puente",
+      "tema": "segundo-ciclo",
+      "etiqueta": "SEGUNDO CICLO · TÍO CARLITOS",
+      "titulo": "De 5° a 8° Básico",
+      "subtitulo": "Encontrando su propia voz y construyendo seguridad en el vértigo de la adolescencia, acompañados por el Tío Carlitos",
+      "mostrarSiVacio": true,
+      "duracionPortada": 7.5,
+      "tramoMusica": "crecimiento",
+      "musica": "./contenido/musica/Djo - End Of Beginning (Official Audio).mp3",
+      "agruparVerticales": true,
+      "elementos": []
+    },
+    {
+      "id": "ano-2023",
+      "ano": "2023",
+      "tipo": "anual",
+      "tema": "segundo-ciclo",
+      "etiqueta": "SEGUNDO CICLO",
+      "titulo": "5° Básico",
+      "subtitulo": "Nuevos desafíos, compañerismo y grandes recuerdos",
+      "carpeta": "contenido/2023-5-basico",
+      "tramoMusica": "crecimiento",
+      "musica": "./contenido/musica/Djo - End Of Beginning (Official Audio).mp3",
+      "agruparVerticales": true,
+      "elementos": [
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2023-5-basico/2023-03-03_20230303_105604.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2023-5-basico/2023-03-03_20230303_114125.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2023-5-basico/2023-03-03_20230303_114127.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2023-5-basico/2023-03-03_20230303_114132.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2023-5-basico/2023-10-13_20231013_123830_05.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2023-5-basico/2023-10-16_20231016_093328.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2023-5-basico/2023-10-18_20231018_115930(0).jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2023-5-basico/2023-10-18_20231018_124359.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "id": "ano-2024",
+      "ano": "2024",
+      "tipo": "anual",
+      "tema": "segundo-ciclo",
+      "etiqueta": "CADA VEZ MÁS GRANDES",
+      "titulo": "6° Básico",
+      "subtitulo": "Aventuras compartidas, amistad verdadera y manos dando forma a sus sueños en el noble arte de la carpintería",
+      "carpeta": "contenido/2024-6-basico",
+      "tramoMusica": "crecimiento",
+      "musica": "./contenido/musica/Djo - End Of Beginning (Official Audio).mp3",
+      "agruparVerticales": true,
+      "elementos": [
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2024-6-basico/2024-03-05_20240305_104947.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 18.4
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-03-05_20240305_105227.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2024-6-basico/2024-03-06_20240306_103941.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 29
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-03-06_20240306_111149.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-03-08_20240308_111213.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-03-08_20240308_111252.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2024-6-basico/2024-03-13_20240313_131352_99.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 15.7
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-03-15_20240315_125122.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-04-01_20240401_104906.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-05-02_20240502_102258.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-05-10_20240510_102533.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-05-22_20240522_122928.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-05-22_20240522_124550.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-05-22_20240522_124652.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-05-22_20240522_124826.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-05-22_20240522_125018.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2024-6-basico/2024-07-30_20240730_130053.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 32.2
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-07-30_20240730_130117.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-07-30_20240730_130125.png",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-07-30_20240730_131350.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-07-30_20240730_131517.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2024-6-basico/2024-07-30_20240730_134020.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 7.2
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-08-09_20240809_095812.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-08-09_20240809_120356.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-09-13_20240913_122540.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2024-6-basico/2024-09-13_20240913_122556.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "id": "ano-2025",
+      "ano": "2025",
+      "tipo": "anual",
+      "tema": "segundo-ciclo",
+      "etiqueta": "EN LA RECTA FINAL",
+      "titulo": "7° Básico",
+      "subtitulo": "Abriendo ventanas al mundo digital, con los pies en la tierra y el alma junto al río",
+      "carpeta": "contenido/2025-7-basico",
+      "tramoMusica": "despedida",
+      "musica": "./contenido/musica/Djo - End Of Beginning (Official Audio).mp3",
+      "agruparVerticales": true,
+      "elementos": [
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-05-30_20250530_091914_02.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-05-30_20250530_092420_05.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2025-7-basico/2025-05-30_20250530_092420_06.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 15.2
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-05-30_20250530_092701_05.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-06-06_20250606_121747.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-06-06_20250606_122024.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-10-14_20251014_090612.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-10-14_20251014_091032.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-10-14_20251014_092017.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-10-14_20251014_092342.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2025-7-basico/2025-10-14_20251014_093002.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 23.3
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-10-14_20251014_094801.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-10-16_20251016_091808.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-11-11_20251111_110417.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-11-11_20251111_111544.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-11-11_20251111_111549.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-11-11_20251111_112459.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-11-11_20251111_114027.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-11-11_20251111_115402.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-11-11_20251111_123127.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-11-11_20251111_124123.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-11-11_20251111_124615.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-12-09_20251209_101933.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-12-09_20251209_102057.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-12-09_20251209_102757.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-12-09_20251209_102949.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-12-09_20251209_103225.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-12-09_20251209_103508.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2025-7-basico/2025-12-09_20251209_104149.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "id": "ano-2026",
+      "ano": "2026",
+      "tipo": "anual",
+      "tema": "octavo",
+      "etiqueta": "EL ÚLTIMO AÑO · EL ÚLTIMO BAILE",
+      "titulo": "8° Básico",
+      "subtitulo": "Nuestro último baile juntos: Una alianza ganadora y el cierre de una etapa inolvidable antes de abrir las alas",
+      "carpeta": "contenido/2026-8-basico",
+      "tramoMusica": "despedida",
+      "musica": "./contenido/musica/Alex Warren - Ordinary (Official Video).mp3",
+      "agruparVerticales": true,
+      "elementos": [
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/0.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/1.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2026-8-basico/01.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 12.7
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/3.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/4.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/5.jpeg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/6.jpeg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/7.jpeg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-04-24_20260424_125549.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-04-24_20260424_125604.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-04-24_20260424_125732.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-05-08_20260508_085613_02.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-05-08_20260508_093127.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-05-19_20260519_084724.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-05-19_20260519_084732.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-06-11_20260611_122907.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-06-11_20260611_132533.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-07-30_20260730_130320.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-07-30_20260730_130327.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-10-01_20261001_125823.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-10-07_20261007_113037.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-10-15_20261015_092436.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-10-15_20261015_094515.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-10-15_20261015_110755.jpg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-10-15_20261015_111948_05.jpg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-10-15_20261015_111948_051.jpeg",
+          "orientacion": "horizontal",
+          "texto": ""
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-10-15_20261015_111948_0511.jpeg",
+          "orientacion": "vertical",
+          "texto": ""
+        },
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2026-8-basico/2026-12-31_01_20261218_101142.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 51.5,
+          "encadenar": true
+        },
+        {
+          "tipo": "video",
+          "archivo": "./contenido/2026-8-basico/2026-12-31_02_20261218_114807.mp4",
+          "audio": "mix",
+          "texto": "",
+          "duracionEstimada": 11.3
+        },
+        {
+          "tipo": "foto",
+          "archivo": "./contenido/2026-8-basico/2026-12-31_03_20261218_114748.jpg",
+          "orientacion": "horizontal",
+          "texto": "",
+          "duracion": 8,
+          "efecto": "zoom-epico"
+        }
+      ]
+    }
+  ],
+  "estudiantes": [
+    "José Gabriel Andrade Peña",
+    "Agustín Alonso Bustos Salazar",
+    "Simón Alonso Delgadillo Martínez",
+    "Alberto Javier Estrada Zambrano",
+    "Emilia Agustina Fica Molina",
+    "Aral Guiobani Henríquez Bustos",
+    "Mariannell Inés Martínez Zúñiga",
+    "Trinidad Pascalle Obando Pardo",
+    "Génesis Antonella Peralta Herrera",
+    "Emilia Javiera Raillanca Reyes",
+    "Agustín Alexander Reyes Bórquez",
+    "Trinidad Daniela Rubilar Arriaza",
+    "Emilia Agustina Ruiz Cuevas",
+    "Lucas Wladimir Silva Montecinos",
+    "Belén Antonella Silva Troncoso",
+    "Johann Eduardo Belmar Manque",
+    "Josefina Monserrat Villa Almonacid",
+    "Martina Antonella Gatica Lara",
+    "Eduardo Antonio Pino Lovera",
+    "Joaquín Alexander Díaz San Martín"
+  ],
+  "cierre": {
+    "titulo": "Despedida y Generación",
+    "musica": "./contenido/musica/Wiz Khalifa - See You Again ft. Charlie Puth [Official Video] Furious 7 Soundtra.mp3",
+    "dedicatoria": "Gracias por llenar de vida, risas y aprendizajes cada rincón de nuestra escuela. Hoy cierran un capítulo hermoso y comienzan un nuevo camino en la enseñanza media.",
+    "firma": "Con todo el cariño de su Profesor Jefe y la Comunidad Educativa",
+    "duracionDedicatoria": 7.5,
+    "tituloCreditos": "Hasta siempre, querida Generación 2026",
+    "duracionPortadaCreditos": 6.8,
+    "duracionCreditos": 58,
+    "mensajeFinal": "Caminen con orgullo y sueñen en grande. La Escuela Roberto Ojeda Torres siempre será su casa.",
+    "tituloFinal": "¡Felicidades, Licenciados!",
+    "subtituloFinal": "Generación 2026 - 8° Básico - Escuela Roberto Ojeda Torres",
+    "carpetaRetratos2026": "contenido/07-retratos-2026",
+    "retratosEstudiantes": [
+      {
+        "numero": 1,
+        "nombre": "José Gabriel Andrade Peña",
+        "fotoAntes": "./contenido/01-guaguitas/01-José_Andrade.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/01-José_Andrade.JPG"
+      },
+      {
+        "numero": 2,
+        "nombre": "Agustín Alonso Bustos Salazar",
+        "fotoAntes": "./contenido/01-guaguitas/02-Agustin_Bustos.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/02-Agustin_Bustos.JPG"
+      },
+      {
+        "numero": 3,
+        "nombre": "Simón Alonso Delgadillo Martínez",
+        "fotoAntes": "./contenido/01-guaguitas/03-Simón_Delgadillo.jpeg",
+        "fotoAhora": "./contenido/07-retratos-2026/03-Simón_Delgadillo.JPG"
+      },
+      {
+        "numero": 4,
+        "nombre": "Alberto Javier Estrada Zambrano",
+        "fotoAntes": "./contenido/01-guaguitas/04-Alberto_Estrada.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/04-Alberto_Estrada.JPG"
+      },
+      {
+        "numero": 5,
+        "nombre": "Emilia Agustina Fica Molina",
+        "fotoAntes": "./contenido/01-guaguitas/05-Emilia_Fica.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/05-Emilia_Fica.JPG"
+      },
+      {
+        "numero": 6,
+        "nombre": "Aral Guiobani Henríquez Bustos",
+        "fotoAntes": "./contenido/01-guaguitas/06-Aral_Henriquez.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/06-Aral_Henriquez.JPG"
+      },
+      {
+        "numero": 7,
+        "nombre": "Mariannell Inés Martínez Zúñiga",
+        "fotoAntes": "./contenido/01-guaguitas/07-Mariannell_Martinez.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/07-Mariannell_Martinez.JPG"
+      },
+      {
+        "numero": 8,
+        "nombre": "Trinidad Pascalle Obando Pardo",
+        "fotoAntes": "./contenido/01-guaguitas/08-Trinidad_Obando.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/08-Trinidad_Obando.JPG"
+      },
+      {
+        "numero": 9,
+        "nombre": "Génesis Antonella Peralta Herrera",
+        "fotoAntes": "./contenido/01-guaguitas/09-Genesis_Peralta.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/09-Genesis_Peralta.JPG"
+      },
+      {
+        "numero": 10,
+        "nombre": "Emilia Javiera Raillanca Reyes",
+        "fotoAntes": "./contenido/01-guaguitas/10-Emilia_Raillanca.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/10-Emilia_Raillanca.jpeg"
+      },
+      {
+        "numero": 11,
+        "nombre": "Agustín Alexander Reyes Bórquez",
+        "fotoAntes": "./contenido/01-guaguitas/11-Agustin_Reyes.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/11-Agustin_Reyes.JPG"
+      },
+      {
+        "numero": 12,
+        "nombre": "Trinidad Daniela Rubilar Arriaza",
+        "fotoAntes": "./contenido/01-guaguitas/12-Trinidad_Rubilar.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/12-Trinidad_Rubilar.JPG"
+      },
+      {
+        "numero": 13,
+        "nombre": "Emilia Agustina Ruiz Cuevas",
+        "fotoAntes": "./contenido/01-guaguitas/13-Emilia_Ruiz.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/13-Emilia_Ruiz.JPG"
+      },
+      {
+        "numero": 14,
+        "nombre": "Lucas Wladimir Silva Montecinos",
+        "fotoAntes": "./contenido/01-guaguitas/14-Lucas_Silva.jpeg",
+        "fotoAhora": "./contenido/07-retratos-2026/14-Lucas_Silva.JPG"
+      },
+      {
+        "numero": 15,
+        "nombre": "Belén Antonella Silva Troncoso",
+        "fotoAntes": "./contenido/01-guaguitas/15-Belen_Silva.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/15-Belen_Silva.JPG"
+      },
+      {
+        "numero": 16,
+        "nombre": "Johann Eduardo Belmar Manque",
+        "fotoAntes": "./contenido/01-guaguitas/16-Johann_Belmar.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/16-Johann_Belmar.JPG"
+      },
+      {
+        "numero": 17,
+        "nombre": "Josefina Monserrat Villa Almonacid",
+        "fotoAntes": "./contenido/01-guaguitas/17-Josefina_Villa.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/17-Josefina_Villa.JPG"
+      },
+      {
+        "numero": 18,
+        "nombre": "Martina Antonella Gatica Lara",
+        "fotoAntes": "./contenido/01-guaguitas/18-Martina_Gatica.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/18-Martina_Gatica.JPG"
+      },
+      {
+        "numero": 19,
+        "nombre": "Eduardo Antonio Pino Lovera",
+        "fotoAntes": "./contenido/01-guaguitas/19-Eduardo_Pino.jpg",
+        "fotoAhora": "./contenido/07-retratos-2026/19-Eduardo_Pino.JPG"
+      },
+      {
+        "numero": 20,
+        "nombre": "Joaquín Alexander Díaz San Martín",
+        "fotoAntes": "./contenido/01-guaguitas/20-Joaquin_Diaz.jpeg",
+        "fotoAhora": "./contenido/07-retratos-2026/20-Joaquin_Diaz.JPG"
+      }
+    ],
+    "carpetaVideosFinales": "contenido/08-cierre-epico",
+    "audioVideosFinales": "silencio",
+    "videosFinales": [
+      {
+        "archivo": "./contenido/08-cierre-epico/1.mp4",
+        "duracionEstimada": 6.9
+      },
+      {
+        "archivo": "./contenido/08-cierre-epico/2.mp4",
+        "duracionEstimada": 12
+      }
+    ]
+  },
+  "duracionObjetivoMinutos": 9.5,
+  "ajusteAutomaticoRitmo": true
+}
