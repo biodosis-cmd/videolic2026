@@ -542,6 +542,7 @@ export class CinemaEngine {
     this._remainingMs = 0;
     this._activeVideo = null;
     this._imageCache = new Map(); // Mantiene referencias vivas de imágenes ya decodificadas en RAM
+    this._videoPreloadCache = new Map(); // Pre-búfer de los próximos videos para arranque instantáneo
     this._transitionToken = 0;
     this._clockInterval = null;
   }
@@ -683,10 +684,13 @@ export class CinemaEngine {
     this._stopActiveVideo(false);
     this.currentIndex = index;
 
-    // 1. Preparar escena fuera de pantalla y ESPERAR a que TODAS las imágenes estén 100% decodificadas
-    //    antes de iniciar el fundido y el temporizador (adiós recuadros vacíos o fotos a medias)
+    // 1. Preparar escena fuera de pantalla y ESPERAR a que TODAS las imágenes estén decodificadas
+    //    y que cualquier video tenga ya su primer cuadro listo (adiós pantallas negras de 5 segundos)
     const rendered = this._renderScene(scene);
-    await this._waitForImagesDecoded(rendered.node, 4500);
+    await Promise.all([
+      this._waitForImagesDecoded(rendered.node, 4500),
+      this._waitForFirstVideoReady(rendered, 4500),
+    ]);
 
     // Si el usuario saltó a otra escena mientras se decodificaba esta, abortamos sin parpadeos
     if (token !== this._transitionToken || !this.isPlaying) return;
@@ -937,6 +941,27 @@ export class CinemaEngine {
     return Promise.race([allDone, safetyTimeout]);
   }
 
+  _waitForFirstVideoReady(rendered, timeoutMs = 4500) {
+    const firstVid = rendered.videoEl || (rendered.videoSequence && rendered.videoSequence[0]) || null;
+    if (!firstVid) return Promise.resolve();
+    if (firstVid.readyState >= 3) return Promise.resolve(); // HAVE_FUTURE_DATA ya listo
+
+    const readyPromise = new Promise((resolve) => {
+      const done = () => {
+        firstVid.removeEventListener('canplay', done);
+        firstVid.removeEventListener('loadeddata', done);
+        firstVid.removeEventListener('error', done);
+        resolve();
+      };
+      firstVid.addEventListener('canplay', done, { once: true });
+      firstVid.addEventListener('loadeddata', done, { once: true });
+      firstVid.addEventListener('error', done, { once: true });
+    });
+
+    const safetyTimeout = new Promise((resolve) => setTimeout(resolve, timeoutMs));
+    return Promise.race([readyPromise, safetyTimeout]);
+  }
+
   _scheduleNext(ms) {
     if (this._timerId) clearTimeout(this._timerId);
     this._sceneStartedAt = performance.now();
@@ -1028,6 +1053,40 @@ export class CinemaEngine {
         }
       }
     }
+
+    // Pre-cargar los próximos videos (hasta 3 escenas por delante) para evitar pantallas negras online
+    const upcomingVideoUrls = new Set();
+    for (let i = startIdx; i < Math.min(this.timeline.scenes.length, startIdx + 3); i += 1) {
+      const sc = this.timeline.scenes[i];
+      if ((sc.type === 'intro-video' || sc.type === 'video-clip') && sc.src) {
+        upcomingVideoUrls.add(sc.src);
+      } else if (sc.type === 'video-sequence' && Array.isArray(sc.videos)) {
+        sc.videos.forEach((v) => v && upcomingVideoUrls.add(v));
+      }
+    }
+
+    // Liberar videos pre-cargados que ya quedaron atrás
+    for (const [vUrl, vEl] of this._videoPreloadCache.entries()) {
+      if (!upcomingVideoUrls.has(vUrl)) {
+        try {
+          vEl.pause();
+          vEl.removeAttribute('src');
+          vEl.load();
+        } catch {}
+        this._videoPreloadCache.delete(vUrl);
+      }
+    }
+
+    for (const vUrl of upcomingVideoUrls) {
+      if (this._videoPreloadCache.has(vUrl)) continue;
+      const v = document.createElement('video');
+      v.preload = 'auto';
+      v.muted = true;
+      v.playsInline = true;
+      v.src = vUrl;
+      try { v.load(); } catch {}
+      this._videoPreloadCache.set(vUrl, v);
+    }
   }
 
   _renderScene(scene) {
@@ -1035,11 +1094,19 @@ export class CinemaEngine {
       const wrap = document.createElement('div');
       wrap.className = 'scene-video-sequence';
       const videoEls = (scene.videos || []).map((src, idx) => {
-        const video = document.createElement('video');
-        video.src = src;
-        video.playsInline = true;
-        video.preload = 'auto';
-        video.controls = false;
+        const preloaded = this._videoPreloadCache.get(src);
+        let video;
+        if (preloaded) {
+          video = preloaded;
+          this._videoPreloadCache.delete(src);
+        } else {
+          video = document.createElement('video');
+          video.src = src;
+          video.playsInline = true;
+          video.preload = 'auto';
+          video.controls = false;
+        }
+        video.currentTime = 0;
         if (idx === 0) video.classList.add('is-current');
         wrap.appendChild(video);
         return video;
@@ -1063,11 +1130,19 @@ export class CinemaEngine {
         return { node: wrap, videoEl: null };
       }
 
-      const video = document.createElement('video');
-      video.src = scene.src;
-      video.playsInline = true;
-      video.preload = 'auto';
-      video.controls = false;
+      const preloaded = this._videoPreloadCache.get(scene.src);
+      let video;
+      if (preloaded) {
+        video = preloaded;
+        this._videoPreloadCache.delete(scene.src);
+        try { video.currentTime = 0; } catch {}
+      } else {
+        video = document.createElement('video');
+        video.src = scene.src;
+        video.playsInline = true;
+        video.preload = 'auto';
+        video.controls = false;
+      }
       wrap.appendChild(video);
 
       if (scene.caption) {

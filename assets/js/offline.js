@@ -3,7 +3,7 @@
  * Permite verificar y descargar el 100% de fotos, videos, música y fuentes antes de ir al gimnasio.
  */
 
-export const CACHE_NAME = 'licenciatura-rot-v20';
+export const CACHE_NAME = 'licenciatura-rot-v21';
 
 export class OfflineManager {
   constructor() {

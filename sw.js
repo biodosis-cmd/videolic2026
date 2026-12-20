@@ -4,7 +4,7 @@
  * - Soporte nativo de cabeceras HTTP Range (206 Partial Content) para videos MP4 y música MP3/WAV
  */
 
-const CACHE_NAME = 'licenciatura-rot-v20';
+const CACHE_NAME = 'licenciatura-rot-v21';
 
 const CORE_FILES = [
   './',
@@ -119,17 +119,18 @@ async function handleRangeRequest(request) {
   const cached = await cache.match(request.url, { ignoreSearch: true });
 
   if (!cached) {
-    // Si no está en caché aún, ir a la red normalmente
+    // Si no está en caché aún, delegar directo a la red (streaming nativo CDN de Netlify)
     return fetch(request);
   }
 
   const rangeHeader = request.headers.get('range');
-  const fullBuffer = await cached.arrayBuffer();
-  const totalSize = fullBuffer.byteLength;
+  // Usar blob.slice() en vez de arrayBuffer() evita cargar 80 MB enteros en RAM por cada fragmento
+  const fullBlob = await cached.blob();
+  const totalSize = fullBlob.size;
 
   const match = /bytes=(\d+)-(\d*)/.exec(rangeHeader || '');
   if (!match) {
-    return new Response(fullBuffer, {
+    return new Response(fullBlob, {
       status: 200,
       headers: {
         'Content-Type': cached.headers.get('Content-Type') || 'application/octet-stream',
@@ -149,14 +150,14 @@ async function handleRangeRequest(request) {
     });
   }
 
-  const sliced = fullBuffer.slice(start, end + 1);
-  return new Response(sliced, {
+  const slicedBlob = fullBlob.slice(start, end + 1);
+  return new Response(slicedBlob, {
     status: 206,
     statusText: 'Partial Content',
     headers: {
       'Content-Type': cached.headers.get('Content-Type') || 'application/octet-stream',
       'Content-Range': `bytes ${start}-${end}/${totalSize}`,
-      'Content-Length': String(sliced.byteLength),
+      'Content-Length': String(slicedBlob.size),
       'Accept-Ranges': 'bytes',
     },
   });
