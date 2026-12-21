@@ -4,7 +4,7 @@
  * - Soporte nativo de cabeceras HTTP Range (206 Partial Content) para videos MP4 y música MP3/WAV
  */
 
-const CACHE_NAME = 'licenciatura-rot-v21';
+const CACHE_NAME = 'licenciatura-rot-v22';
 
 const CORE_FILES = [
   './',
@@ -14,6 +14,7 @@ const CORE_FILES = [
   './cache-manifest.json',
   './assets/css/fonts.css',
   './assets/css/styles.css',
+  './assets/img/fondo-historia.jpeg',
   './assets/js/app.js',
   './assets/js/engine.js',
   './assets/js/audio.js',

@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-20T01:20:57.204Z",
-  "totalArchivos": 192,
-  "pesoTotalMB": 147.11,
+  "actualizado": "2026-12-21T02:56:32.572Z",
+  "totalArchivos": 193,
+  "pesoTotalMB": 147.26,
   "archivos": [
     "./",
     "./index.html",
@@ -10,6 +10,7 @@
     "./cache-manifest.json",
     "./assets/css/fonts.css",
     "./assets/css/styles.css",
+    "./assets/img/fondo-historia.jpeg",
     "./assets/js/app.js",
     "./assets/js/engine.js",
     "./assets/js/audio.js",

@@ -112,6 +112,20 @@ body.cursor-hidden * {
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
+  background-color: var(--bg-deep);
+}
+
+#atmosphere::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('../img/fondo-historia.jpeg') center center / cover no-repeat;
+  opacity: 0.96;
+  transition: opacity 1.4s var(--ease-cinema);
+}
+
+body.is-playing-video #atmosphere::before {
+  opacity: 0.14;
 }
 
 .atmo-gradient {
@@ -122,13 +136,14 @@ body.cursor-hidden * {
     radial-gradient(ellipse 66% 54% at 84% 24%, var(--bg-glow-1), transparent 68%),
     radial-gradient(ellipse 74% 48% at 50% 96%, var(--bg-glow-2), transparent 66%),
     radial-gradient(circle at 50% 48%, rgba(255, 240, 214, 0.04), transparent 60%);
+  opacity: 0.42;
   transition: background 2.4s var(--ease-cinema);
   animation: atmoBreath 18s ease-in-out infinite alternate;
 }
 
 @keyframes atmoBreath {
-  0% { transform: scale(1) translate3d(0, 0, 0); opacity: 0.92; }
-  100% { transform: scale(1.06) translate3d(-1.5%, 1%, 0); opacity: 1; }
+  0% { transform: scale(1) translate3d(0, 0, 0); opacity: 0.34; }
+  100% { transform: scale(1.06) translate3d(-1.5%, 1%, 0); opacity: 0.5; }
 }
 
 #particles-canvas {
@@ -147,14 +162,14 @@ body.is-playing-video #particles-canvas {
 .atmo-grain {
   position: absolute;
   inset: 0;
-  opacity: 0.025;
+  opacity: 0.02;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
 }
 
 .atmo-vignette {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at center, transparent 52%, rgba(0, 0, 0, 0.62) 100%);
+  background: radial-gradient(ellipse at center, transparent 60%, rgba(8, 4, 2, 0.28) 100%);
 }
 
 /* ==========================================================================
@@ -249,8 +264,8 @@ body.is-playing-video #particles-canvas {
   place-items: center;
   padding: clamp(20px, 4vw, 48px);
   background:
-    radial-gradient(ellipse 80% 44% at 50% 100%, rgba(245, 178, 62, 0.16), transparent 65%),
-    radial-gradient(circle at 50% 42%, rgba(56, 26, 10, 0.45), rgba(18, 9, 4, 0.88) 74%);
+    radial-gradient(ellipse 74% 40% at 50% 100%, rgba(245, 178, 62, 0.12), transparent 65%),
+    radial-gradient(circle at 50% 48%, rgba(20, 11, 6, 0.34), rgba(14, 7, 3, 0.22) 82%);
   transition: opacity 1.1s var(--ease-cinema), visibility 1.1s var(--ease-cinema), transform 1.1s var(--ease-cinema);
 }
 
@@ -554,18 +569,21 @@ body:not(.is-standby) .standby-screen {
 
 .ambient-backdrop {
   position: absolute;
-  inset: -8%;
-  width: 116%;
-  height: 116%;
+  inset: -6%;
+  width: 112%;
+  height: 112%;
   object-fit: cover;
-  filter: blur(46px) saturate(1.08) brightness(0.36);
-  transform: scale(1.08);
-  opacity: 0.92;
+  filter: blur(46px) saturate(1.08) brightness(0.42);
+  transform: scale(1.06);
+  opacity: 0.28;
+  mask-image: radial-gradient(ellipse 64% 66% at 50% 50%, black 28%, transparent 82%);
+  -webkit-mask-image: radial-gradient(ellipse 64% 66% at 50% 50%, black 28%, transparent 82%);
   pointer-events: none;
 }
 
 .scene-baby .ambient-backdrop {
-  filter: blur(48px) sepia(0.28) saturate(1.05) brightness(0.34);
+  filter: blur(48px) sepia(0.28) saturate(1.05) brightness(0.4);
+  opacity: 0.26;
 }
 
 .baby-polaroid {
